@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270">
+<style>
+.fu{animation:fu .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.fi{animation:fi 1.1s ease both}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.draw{stroke-dasharray:1200;animation:draw 1.8s ease-out both}
+@keyframes draw{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}
+.flow{animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+.ring{animation:ring 3s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ring{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
+.sweep{animation:sweep 6s ease-in-out 1.8s infinite both}
+@keyframes sweep{0%{transform:translateX(40px)}40%,100%{transform:translateX(1100px)}}
+.star{opacity:0;animation:star 10s linear 2.2s infinite both}
+@keyframes star{0%{opacity:0;transform:translate(70px,6px)}2%{opacity:1}11%{opacity:1}14%,100%{opacity:0;transform:translate(470px,136px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14110c"/><stop offset="1" stop-color="#0b0d10"/></linearGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff1cc" stop-opacity="0"/><stop offset=".5" stop-color="#fff6de" stop-opacity=".95"/><stop offset="1" stop-color="#fff1cc" stop-opacity="0"/></linearGradient>
+<linearGradient id="tail" gradientUnits="userSpaceOnUse" x1="-130" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#fff6de" stop-opacity=".95"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="839" height="269" rx="14" fill="url(#g)" stroke="#2b2822"/>
+<text class="fi" style="animation-delay:0.1s" x="44" y="56" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#9a958b">GITHUB · BILAL-MARJI</text>
+<text class="fu" style="animation-delay:0.2s" x="42" y="118" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="58" fill="#ece7dd">Bilal</text>
+<text class="fu" style="animation-delay:0.45s" x="42" y="178" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="58" font-style="italic" fill="#d8ab52">Marji</text>
+<clipPath id="cm"><text x="42" y="178" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="58" font-style="italic">Marji</text><text x="714" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="52" font-style="italic">BM</text></clipPath>
+<g clip-path="url(#cm)"><rect class="sweep" x="-200" y="100" width="120" height="100" fill="url(#sw)"/></g>
+<g class="star"><g transform="rotate(18)"><polygon points="-130,0 0,-1.3 0,1.3" fill="url(#tail)"/><circle r="6" fill="#fff6de" opacity=".22"/><circle r="2" fill="#ffffff"/></g></g>
+<text class="fu" style="animation-delay:0.75s" x="44" y="220" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ece7dd">High school student who builds tools for problems I run into.</text>
+<path class="fi" style="animation-delay:0.3s" d="M640 236 V110 A74 74 0 0 1 788 110 V236 Z" fill="#1b1810"/><path class="draw" style="animation-delay:0.3s" d="M640 236 V110 A74 74 0 0 1 788 110 V236 Z" fill="none" stroke="#d8ab52" stroke-opacity="0.6"/>
+<path d="M652 228 V112 A62 62 0 0 1 776 112 V228 Z" fill="none" stroke="#d8ab52" stroke-opacity="0.3" stroke-dasharray="2 4" class="flow"/>
+<text class="fu" style="animation-delay:1.0s" x="714" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="52" font-style="italic" fill="#d8ab52">BM</text>
+</svg>
